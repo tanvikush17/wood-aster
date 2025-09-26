@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ants</title>
+    <link rel="stylesheet" href="static/styles/ants-style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Merienda+One">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@300;400;700&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@300;400;700&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+<div class="hero-container">
+    <img class="hero-image" src="{{ url_for('static',filename='images/antspage-img/hero-ants.webp') }}">
+</div>
+<header class="header">
+    <a href="{{ url_for('index') }}"><img class="logo" src="{{ url_for('static',filename='images/logo.jpg') }}"></a>
+    <div class="name1">
+        WOOD'ASTER <br><p>PEST CONTROL</p>
+    </div> 
+    <div>
+        <ul class="nav-bar">
+          <li><a href="{{ url_for('index') }}">Home</a></li>
+          <li><a href="{{ url_for('services') }}">Services</a></li>
+          <li><a href="{{ url_for('aboutus') }}">About us</a></li>
+          <li><a href="{{ url_for('contactus') }}">Contact us</a></li>
+        </ul>
+    </div> 
+    <div class="dropdown">
+    <label for="menu-toggle" class="menu-btn"><i class="fa fa-bars"></i></label>
+    <input type="checkbox" id="menu-toggle">
+    <div class="dropdown-content">
+      <a href="{{ url_for('index') }}">Home</a>
+      <a href="{{ url_for('services') }}">Services</a>
+      <a href="{{ url_for('aboutus') }}">About us</a>
+      <a href="{{ url_for('contactus') }}">Contact us</a>
+      
+    </div> 
+</header> 
+<div class="hero-title">ANTS<br> MANAGEMENT</div>
+<div class="what">
+    <div>
+    <h1>WHAT ARE ANTS ?</h1>
+    <P>Ants are small social insects (family Formicidae) with bodies divided into head, thorax, and abdomen joined by a narrow “waist”. Their antennae are elbowed, and their coloration ranges from black, brown, red, or yellow. They live in organized colonies with roles like workers, soldiers, and a queen.</P>
+    </div>
+    <div>
+        <img class="what-img" src="{{ url_for('static',filename='images/ant.jpg') }}">
+    </div>
+</div>
+<div class="sign">
+    <div>
+        <img class="what-img" src="{{ url_for('static',filename='images/antspage-img/sign-ants.jpg') }}">
+    </div>
+    <div>
+        <h1>SIGNS OF ANTS INFESTATION</h1>
+        <P>You might see lines of ants marching along walls, baseboards, or countertops, following a pheromone trail to food or water. Small piles of dirt, soil, or sawdust near walls, under patios or wooden beams (especially with carpenter ants) are also common indicators. </P>
+        
+    </div>
+</div>
+<div class="tips">
+    <div>
+    <h1>TIPS FOR ANTS CONTROL</h1>
+    <P><b>Use slow-acting baits placed along ant trails</b><br>
+        &rarr; Put ant bait stations or gel and spray where you see ants traveling<br>
+        <b>Eliminate attractants</b><br>
+        &rarr; Find and close cracks, gaps, or potential entrances (around doors, windows, plumbing lines).</P>
+    </div>
+    <div>
+        <img class="what-img" src="{{ url_for('static',filename='images/antspage-img/tips-ants.jpeg') }}">
+    </div>
+</div>
+<div class="benefit">
+    <div>
+        <img class="what-img" src="{{ url_for('static',filename='images/antspage-img/benefit-ants.jpg') }}">
+    </div>
+    <div>
+        <h1>BENEFITS OF ANTS MANAGEMENT</h1>
+        <P>&check; Reduces risk of contamination and disease spread from ants in kitchens and food areas.<br>
+           &check; Prevents damage to structures, wires, woodwork that certain ant species (e.g. carpenter ants) can cause.<br>
+           &check; Improves comfort and quality of life by eliminating nuisance trails and bites.<br>
+           &check; Cuts down on the cost of repeated damage repair and the use of harsh pesticides.
+        
+        </P>
+        
+    </div>
+</div>
+<a href="/#inquiry-form">
+                <div class="get-quote-link" >Request Quote</div>
+                </a>
+<footer>
+    <div class="footer-container">
+    <!-- Contact Section -->
+    <div class="footer-section">
+    
+      <h3 style="margin-left: 0px;">CONTACT</h3>
+      <i style="margin-right: 10px;" class="fa fa-phone"></i> <p style="margin-left:40px; margin-top:-25px;">7048553014</p>
+      <i style="margin-right: 10px;" class="fa fa-envelope"></i><p style="margin-left:40px; margin-top:-25px;"> woodasterpestcontrol@gmail.com</p>
+      <i style="margin-left: 0px;" class="fa fa-map-marker-alt"></i><p style="height:141px; width:242px; margin-left:40px; margin-top:-25px;"> E-804, Arise Atlantis, Beside Parmeshwar 7, 
+         Godrej garden city, Jagatpur, Gota, Ahmedabad-382481</p>
+    </div>
+
+    <!-- Links Section -->
+    <div style="margin-left: 20px;" class="footer-section">
+      <h3>LINK</h3>
+      <a href="{{ url_for('index') }}">Home</a>
+      <a href="{{ url_for('services') }}">Services</a>
+      <a href="{{ url_for('aboutus') }}">About us</a>
+      <a href="{{ url_for('contactus') }}">Contact us</a>
+      <div class="footer-icons">
+        <a href="https://www.instagram.com/woodasterpest?igsh=MW05aHVzZm1pbXhzMw=="><i class="fab fa-instagram"></i></a>
+        <a href="https://www.facebook.com/share/16udfKwDF5/"><i class="fab fa-facebook"></i></a>
+        <a href="https://whatsapp.com/channel/0029VaFLbeTJ3jv3PMJPb642"><i class="fab fa-whatsapp"></i></a>
+        <a href="#"><i class="fab fa-google"></i></a>
+      </div>
+    </div>
+    <div style="margin-left: 20px; width:100px">
+      <h3 style="margin-top:20px;font-family: Roboto;">WORK DAYS</h3>
+      <p style="font-family: 'Roboto Mono', monospace;">Mon-Sun</p>
+      
+    </div>
+
+    <!-- Map Section -->
+    <div style="margin-left: 100px;" class="footer-section map">
+      <h3>FIND US</h3>
+      <iframe 
+        src="https://www.google.com/maps?q=E-804,+Arise+Atlantis,+Beside+Parmeshwar+7,+Godrej+garden+city,+Jagatpur,+Gota,+Ahmedabad-382481&output=embed" 
+        allowfullscreen>
+      </iframe>
+    </div>
+    </div>
+  </footer>
+
+  <div class="footer-bottom">
+    Wood’aster pest control. All rights reserved.
+  </div>
+</body>
+</html>
